@@ -1,0 +1,20 @@
+{
+  "name": "pytidylib",
+  "package": "pytidylib",
+  "version": "1.0.0",
+  "title": "مكتبة pytidylib للغة APL",
+  "description": "مكتبة pytidylib للغة APL. كلمات عربية للغة APL تلف حزمة tidylib.",
+  "entry": "pytidylib_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pytidylib"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pytidylib"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pytidylib"
+}
