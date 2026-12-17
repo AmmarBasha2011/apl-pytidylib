@@ -1,11 +1,11 @@
-# مكتبة pytidylib للغة APL
+# مكتبة tidylib للغة APL
 
-مكتبة pytidylib للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `tidylib`.
+مكتبة tidylib للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `tidylib`.
 
 ## التثبيت
 
 ```
-عمار مكتبة تحميل pytidylib
+عمار مكتبة تحميل tidylib
 ```
 
 أو من داخل مشروعك:
