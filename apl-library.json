@@ -1,9 +1,9 @@
 {
-  "name": "pytidylib",
+  "name": "tidylib",
   "package": "pytidylib",
   "version": "1.0.0",
-  "title": "مكتبة pytidylib للغة APL",
-  "description": "مكتبة pytidylib للغة APL. كلمات عربية للغة APL تلف حزمة tidylib.",
+  "title": "مكتبة tidylib للغة APL",
+  "description": "مكتبة tidylib للغة APL. كلمات عربية للغة APL تلف حزمة tidylib.",
   "entry": "pytidylib_funcs.py",
   "license": "PSF-2.0",
   "python": ">=3.9",
